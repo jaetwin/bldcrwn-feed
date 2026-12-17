@@ -14,6 +14,8 @@ jobs:
         with:
           node-version: 22
       - run: node feed.mjs
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
       - run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
